@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Target Attendance Planner</title>
+<link rel="stylesheet" href="option4.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="back-to-home">
+<a href="index.html">← Back to Homepage</a>
+</div>
+
+<div class="container">
+
+<h1>🎯 Target Attendance Planner</h1>
+
+<p class="subtitle">
+Find how many lectures you must attend to reach your desired attendance.
+</p>
+
+<label>Attended Lectures Till Now</label>
+<input type="number" id="attendedLectures">
+
+<label>Total Lectures Till Now</label>
+<input type="number" id="totalLectures">
+
+<div id="current-attendance-display" class="attendance-card hidden">
+<p class="attendance-title">Current Attendance</p>
+<p id="current-percent-value" class="attendance-value"></p>
+</div>
+
+<label>As Of Date</label>
+<input type="date" id="asOfDate">
+
+<label>Lectures Per Day</label>
+<input type="number" id="lecturesPerDay">
+
+<label>Working Days per Week</label>
+<input type="number" id="workingDays" min="1" max="7">
+
+<label>Desired Attendance %</label>
+<input type="number" id="targetPercent">
+
+<h3>Upcoming Holidays</h3>
+
+<div class="calendar-row">
+<input type="date" id="holidayDate">
+<button id="addHolidayBtn">Add</button>
+</div>
+
+<ul id="holidayList"></ul>
+
+<h3>Planned Bunk Days</h3>
+
+<div class="calendar-row">
+<input type="date" id="bunkDate">
+<button id="addBunkBtn">Add</button>
+</div>
+
+<ul id="bunkList"></ul>
+
+<button id="calculateBtn" class="main-btn">
+Calculate Target
+</button>
+
+<div id="result"></div>
+
+<div id="progression"></div>
+
+</div>
+
+<div class="footer">
+💤 Built by Vivek Verma — planning bunks like a professional 😎
+</div>
+
+<script src="option4.js"></script>
+
+</body>
+</html>

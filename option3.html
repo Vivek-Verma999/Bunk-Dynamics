@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Real-Time Bunk Impact</title>
+<link rel="stylesheet" href="option3.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="back-to-home">
+<a href="index.html">← Back to Homepage</a>
+</div>
+
+<div class="container">
+
+<h1>⚡ Real-Time Bunk Impact</h1>
+
+<label>Attended Lectures</label>
+<input type="number" id="attendedLectures">
+
+<label>Total Lectures</label>
+<input type="number" id="totalLectures">
+
+<div id="current-attendance-display" class="attendance-card hidden">
+<p class="attendance-title">Current Attendance</p>
+<p id="current-percent-value" class="attendance-value"></p>
+</div>
+
+<label>As Of Date</label>
+<input type="date" id="asOfDate">
+
+<label>Lectures Today</label>
+<input type="number" id="lecturesToday">
+
+<label>Lectures to Bunk</label>
+<input type="number" id="lecturesToBunk">
+
+<button id="calculateBtn">Calculate</button>
+
+<div id="result-container" class="hidden">
+
+<div class="result-emoji"></div>
+<div class="result-message"></div>
+<div class="final-attendance-value"></div>
+
+</div>
+
+</div>
+
+<div class="footer">
+⚡ Engineered by Vivek Verma — master of calculated bunks 😎
+</div>
+
+<script src="option3.js"></script>
+
+</body>
+</html>

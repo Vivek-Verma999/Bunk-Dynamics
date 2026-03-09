@@ -1,0 +1,301 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* SAME BACKGROUND AS INDEX */
+
+body{
+
+font-family:"Poppins",sans-serif;
+
+min-height:100vh;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+
+color:#e2e8f0;
+
+background:
+radial-gradient(circle at 20% 10%, #153a2d 0%, transparent 40%),
+radial-gradient(circle at 80% 0%, #1a2635 0%, transparent 40%),
+linear-gradient(135deg,#04060b,#0b0f17);
+
+}
+
+
+/* Container */
+
+.container{
+
+max-width:600px;
+width:90%;
+
+margin-top:40px;
+
+padding:35px;
+
+border-radius:16px;
+
+background:rgba(255,255,255,0.03);
+
+border:1px solid rgba(255,255,255,0.08);
+
+box-shadow:0 25px 60px rgba(0,0,0,.7);
+
+}
+
+
+/* Title */
+
+h1{
+
+text-align:center;
+
+margin-bottom:10px;
+
+}
+
+
+/* Section titles */
+
+h2{
+
+margin-top:25px;
+
+margin-bottom:8px;
+
+font-size:18px;
+
+}
+
+
+/* Labels */
+
+label{
+
+display:block;
+
+margin-top:15px;
+
+font-weight:500;
+
+}
+
+
+/* Inputs */
+
+input{
+
+width:100%;
+
+padding:10px;
+
+margin-top:5px;
+
+border-radius:8px;
+
+border:1px solid rgba(255,255,255,0.08);
+
+background:rgba(255,255,255,0.05);
+
+color:#e2e8f0;
+
+}
+
+
+/* Input focus */
+
+input:focus{
+
+outline:none;
+
+border-color:#8cff3f;
+
+box-shadow:0 0 10px rgba(140,255,63,.4);
+
+}
+
+
+/* Buttons */
+
+button{
+
+width:100%;
+
+padding:12px;
+
+margin-top:10px;
+
+border:none;
+
+border-radius:10px;
+
+background:#8cff3f;
+
+color:#04060b;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.25s;
+
+}
+
+button:hover{
+
+transform:translateY(-2px);
+
+box-shadow:0 0 15px rgba(140,255,63,.4);
+
+}
+
+
+/* Holiday Lists */
+
+#preHolidayList div,
+#bunkHolidayList div{
+
+background:rgba(255,255,255,0.05);
+
+border:1px solid rgba(255,255,255,0.08);
+
+padding:10px;
+
+border-radius:8px;
+
+margin-top:8px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+
+/* Remove buttons */
+
+#preHolidayList button,
+#bunkHolidayList button{
+
+width:auto;
+
+padding:6px 10px;
+
+border-radius:6px;
+
+background:#ff4d6d;
+
+color:white;
+
+}
+
+
+/* Attendance card */
+
+.attendance-card{
+
+margin:20px 0;
+
+padding:18px;
+
+background:rgba(255,255,255,0.05);
+
+border-radius:12px;
+
+text-align:center;
+
+border:1px solid rgba(255,255,255,0.08);
+
+}
+
+.attendance-title{
+
+font-size:14px;
+
+opacity:.8;
+
+}
+
+.attendance-value{
+
+font-size:28px;
+
+font-weight:700;
+
+color:#8cff3f;
+
+}
+
+
+/* Back button */
+
+.back-to-home{
+
+margin-top:25px;
+
+}
+
+.back-to-home a{
+
+text-decoration:none;
+
+color:#e2e8f0;
+
+padding:8px 20px;
+
+border-radius:20px;
+
+border:1px solid rgba(255,255,255,0.08);
+
+}
+
+.back-to-home a:hover{
+
+border-color:#8cff3f;
+
+box-shadow:0 0 10px rgba(140,255,63,.3);
+
+}
+
+
+/* Footer */
+
+.footer{
+
+margin-top:35px;
+
+font-size:13px;
+
+opacity:.6;
+
+}
+
+
+/* Chart */
+
+canvas{
+
+margin-top:25px;
+
+background:rgba(255,255,255,0.03);
+
+padding:10px;
+
+border-radius:10px;
+
+border:1px solid rgba(255,255,255,0.08);
+
+}
+
+
+.hidden{
+display:none;
+}

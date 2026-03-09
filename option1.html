@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Day by Day Attendance</title>
+<link rel="stylesheet" href="option1.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="back-to-home">
+<a href="index.html">← Back to Homepage</a>
+</div>
+
+<div class="container">
+
+<h1>📅 Day-by-Day Attendance Analysis</h1>
+<p class="subtitle">Calculate your attendance progression.</p>
+
+<label>Total Lectures Till Now</label>
+<input type="number" id="totalLectures">
+
+<label>Lectures Attended Till Now</label>
+<input type="number" id="attendedLectures">
+
+<div id="current-attendance-display" class="attendance-card hidden">
+<p class="attendance-title">Current Attendance</p>
+<p id="current-percent-value" class="attendance-value"></p>
+</div>
+
+<label>As Of Date</label>
+<input type="date" id="asOfDate">
+
+<label>Lectures Per Day</label>
+<input type="number" id="lecturesPerDay">
+
+<label>Working Days per Week</label>
+<input type="number" id="workingDays" min="1" max="7">
+
+<label>Project Until Date</label>
+<input type="date" id="endDate">
+
+<label>Add Holiday</label>
+
+<div class="holiday-section">
+<input type="date" id="holidayDate">
+<button id="addHolidayBtn">Add</button>
+</div>
+
+<ul id="holidayList"></ul>
+
+<button onclick="calculateAttendance()">Start Analysis 🚀</button>
+
+<div id="result"></div>
+
+</div>
+
+<div class="footer">
+📚 Built by Vivek Verma — calculating attendance instead of studying 😅
+</div>
+
+<script src="option1.js"></script>
+
+</body>
+</html>

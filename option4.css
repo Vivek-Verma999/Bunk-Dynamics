@@ -1,0 +1,310 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+/* SAME BACKGROUND AS INDEX */
+
+body{
+
+font-family:"Poppins",sans-serif;
+
+min-height:100vh;
+
+display:flex;
+flex-direction:column;
+align-items:center;
+
+color:#e2e8f0;
+
+background:
+radial-gradient(circle at 20% 10%, #153a2d 0%, transparent 40%),
+radial-gradient(circle at 80% 0%, #1a2635 0%, transparent 40%),
+linear-gradient(135deg,#04060b,#0b0f17);
+
+}
+
+
+/* Container */
+
+.container{
+
+max-width:600px;
+width:90%;
+
+margin:60px auto;
+
+padding:35px;
+
+border-radius:16px;
+
+background:rgba(255,255,255,0.03);
+
+border:1px solid rgba(255,255,255,0.08);
+
+box-shadow:0 25px 60px rgba(0,0,0,.7);
+
+}
+
+
+/* Titles */
+
+h1{
+text-align:center;
+margin-bottom:10px;
+}
+
+.subtitle{
+text-align:center;
+opacity:.75;
+margin-bottom:20px;
+}
+
+h3{
+margin-top:20px;
+margin-bottom:8px;
+}
+
+
+/* Inputs */
+
+input{
+
+width:100%;
+
+padding:10px;
+
+border-radius:8px;
+
+border:1px solid rgba(255,255,255,0.08);
+
+background:rgba(255,255,255,0.05);
+
+color:#e2e8f0;
+
+margin-bottom:15px;
+
+}
+
+input:focus{
+
+outline:none;
+
+border-color:#8cff3f;
+
+box-shadow:0 0 10px rgba(140,255,63,.4);
+
+}
+
+
+/* Buttons */
+
+button{
+
+background:#8cff3f;
+
+color:#04060b;
+
+border:none;
+
+padding:12px;
+
+border-radius:10px;
+
+cursor:pointer;
+
+font-weight:600;
+
+transition:.25s;
+
+}
+
+button:hover{
+
+transform:translateY(-2px);
+
+box-shadow:0 0 15px rgba(140,255,63,.4);
+
+}
+
+
+/* Calendar rows */
+
+.calendar-row{
+display:flex;
+gap:10px;
+}
+
+
+/* Lists */
+
+ul{
+list-style:none;
+padding:0;
+}
+
+ul li{
+
+background:rgba(255,255,255,0.05);
+
+border:1px solid rgba(255,255,255,0.08);
+
+padding:8px 12px;
+
+border-radius:8px;
+
+margin-bottom:6px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+
+/* Remove button */
+
+.remove-btn{
+
+background:#ff4d6d;
+
+color:white;
+
+padding:4px 10px;
+
+border-radius:6px;
+
+}
+
+
+/* Attendance card */
+
+.attendance-card{
+
+margin:20px 0;
+
+padding:18px;
+
+background:rgba(255,255,255,0.05);
+
+border-radius:12px;
+
+text-align:center;
+
+border:1px solid rgba(255,255,255,0.08);
+
+}
+
+.attendance-value{
+
+font-size:28px;
+
+font-weight:700;
+
+color:#8cff3f;
+
+}
+
+
+/* Result */
+
+#result{
+
+margin-top:25px;
+
+background:rgba(255,255,255,0.05);
+
+padding:20px;
+
+border-radius:12px;
+
+border:1px solid rgba(255,255,255,0.08);
+
+}
+
+
+/* Progression */
+
+#progression{
+
+margin-top:20px;
+
+background:rgba(255,255,255,0.03);
+
+padding:20px;
+
+border-radius:12px;
+
+max-height:300px;
+
+overflow-y:auto;
+
+border:1px solid rgba(255,255,255,0.08);
+
+}
+
+.day-entry{
+
+padding:6px 0;
+
+border-bottom:1px solid rgba(255,255,255,0.08);
+
+}
+
+
+/* Back button */
+
+.back-to-home{
+
+text-align:center;
+
+margin:40px auto;
+
+}
+
+.back-to-home a{
+
+display:inline-block;
+
+padding:10px 25px;
+
+border-radius:20px;
+
+border:1px solid rgba(255,255,255,0.08);
+
+color:#e2e8f0;
+
+text-decoration:none;
+
+}
+
+.back-to-home a:hover{
+
+border-color:#8cff3f;
+
+box-shadow:0 0 10px rgba(140,255,63,.3);
+
+}
+
+
+/* Footer */
+
+.footer{
+
+text-align:center;
+
+margin:30px;
+
+opacity:.6;
+
+}
+
+
+.hidden{
+display:none;
+}
